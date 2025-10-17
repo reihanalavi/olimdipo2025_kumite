@@ -54,7 +54,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Keyboard.Exps.StringFromKeyCode,
 		C3.Plugins.Keyboard.Exps.LastKeyCode,
 		C3.Plugins.Browser.Cnds.IsFullscreen,
-		C3.Plugins.System.Acts.SubVar
+		C3.Plugins.System.Acts.SubVar,
+		C3.Plugins.System.Acts.SetBoolVar
 	];
 };
 self.C3_JsPropNameTable = [

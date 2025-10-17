@@ -1362,7 +1362,8 @@ self.C3_ExpressionFuncs = [
 			return () => (n0.ExpObject() + "+");
 		},
 		() => 0.1,
-		() => 10
+		() => 10,
+		() => 1200
 ];
 
 
